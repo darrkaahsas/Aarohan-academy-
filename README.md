@@ -3,7 +3,6 @@
 A modern, responsive coaching institute and tuition center website template.
 
 ## Features
-- Premium homepage design
 - Responsive mobile-friendly layout
 - Course listing section
 - About and teaching approach section
@@ -21,22 +20,14 @@ A modern, responsive coaching institute and tuition center website template.
 
 ## Installation
 1. Extract the ZIP file.
-2. Open `aarohan_academy_coaching_demo.html` in Chrome.
-3. Customize the institute details.
+2. Open `aarohan_academy_coaching_demo.html` in a browser.
+3. Customize the institute details before publishing.
 
 ## Customization
-Replace the following sample details:
-- Academy name and logo
-- Course names and descriptions
-- Contact number
-- Address
-- Email
-- WhatsApp number
-- Images
+Replace the sample academy name, logo, courses, descriptions, contact details, address, email, WhatsApp number, and images with verified information.
 
 ## Important
-This is a fictional demo template.
-Replace all sample information with verified institute details before publishing.
+This is a fictional demo template. The enquiry form and contact details may contain placeholders and must be configured before use.
 
 ## License
 Demo template for presentation and customization.
